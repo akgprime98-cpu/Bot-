@@ -2,7 +2,7 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, ContextTypes, filters
 import random
 
-TOKEN = "APNA_TOKEN_YAHA_DALO"
+TOKEN = "8634141075:AAHK52jcZ_cQV-qDVklOWXoTy6_vjm6USnA"
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("Haan bhai bol! 😎 Main tera AI dost hu. Kuch bhi puch le.")
